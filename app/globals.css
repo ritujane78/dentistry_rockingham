@@ -1,12 +1,14 @@
+
 @import "tailwindcss";
 
 @theme {
-  --color-pine: #173f36;
-  --color-forest: #214c40;
-  --color-sage: #dfe8dc;
-  --color-cream: #f5f4ec;
-  --color-paper: #fbfaf6;
-  --color-moss: #748a70;
-  --font-sans: Arial, sans-serif;
-  --font-serif: Georgia, serif;
+  --color-pine: #512638;
+  --color-forest: #9B526D;
+  --color-sage: #E8CDD6;
+  --color-cream: #FAF5F5;
+  --color-paper: #FFFFFF;
+  --color-moss: #B8758C;
+
+  --font-sans: var(--font-josefin-sans), sans-serif;
+  --font-serif: var(--font-josefin-sans), sans-serif;
 }
