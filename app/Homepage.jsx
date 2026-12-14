@@ -33,7 +33,7 @@ export default function Home() {
             CARE · COMFORT · CONFIDENCE
           </div>
 
-          <h1 className="mb-[22px] mt-[26px] font-serif text-[58px] leading-[.99] tracking-[-.035em] sm:text-[68px] lg:text-[82px]">
+          <h1 className="mb-[22px] mt-[26px] font-serif text-[48px] leading-[.99] tracking-[-.035em] sm:text-[68px] lg:text-[82px]">
             A healthy smile
             <br />
             starts with <em className="font-normal text-forest">trust.</em>
@@ -127,7 +127,7 @@ export default function Home() {
 
       <section
         id="about"
-        className="relative isolate flex min-h-[75svh] w-full flex-col justify-between overflow-hidden px-[4%] py-10 sm:min-h-[80svh] sm:py-12 md:px-[3%] md:py-14 lg:min-h-[85svh] lg:px-[2%] lg:py-16"
+        className="relative isolate flex min-h-[20svh] w-full flex-col justify-between overflow-hidden px-[4%] pt-6 pb-6 sm:min-h-[80svh] sm:py-12 md:px-[3%] md:py-14 lg:min-h-[85svh] lg:px-[2%] lg:py-16"
       >
         {/* Background image */}
         <div
@@ -151,17 +151,16 @@ export default function Home() {
             <span className="h-px w-[22px] bg-moss" />
             MEET YOUR DENTAL TEAM
           </div>
-
-          <h3 className="mt-8 w-full rounded-sm px-5 py-4 font-serif text-[clamp(2.25rem,5.5vw,65px)]  leading-[1.04] tracking-[-.025em] text-cream sm:px-7 sm:py-5">
+          <h2 className="mt-8 w-full rounded-sm px-5 py-4 font-serif text-[clamp(2.25rem,4.5vw,130px)] leading-[1.04] tracking-[-.025em] text-cream sm:px-7 sm:py-5">
             Good dentistry begins with{" "}
-            <em className="ml-2 italic text-[#A64F70] bg-gradient-to-r from-black/60 via-black/60 to-black/1 px-2 pt-0 pb-2">
+            <em className="sm:mt-2 block bg-none sm:px-2 pb-2 pt-0 italic text-[#A64F70] sm:mt-0 sm:inline sm:bg-gradient-to-r sm:from-black/60 sm:via-black/60 sm:to-black/10">
               good people.
             </em>
-          </h3>
+          </h2>
         </div>
 
         {/* Bottom content */}
-        <div className="mt-12 flex flex-col gap-6 md:flex-row md:items-end md:justify-between md:gap-10">
+        <div className="mt-6 flex flex-col gap-4 sm:mt-8 md:mt-12 md:flex-row md:items-end md:justify-between md:gap-10">
           <p className="mb-0 w-full rounded-sm bg-gradient-to-r from-black/60 via-black/20 to-black/1 px-5 py-4 text-[clamp(18px,2.4vw,35px)] leading-[1.5] text-cream sm:px-7 sm:py-5">
             <span className="font-extrabold text-[#A64F70]">
               Dr. Atul Agrawal
@@ -176,7 +175,7 @@ export default function Home() {
           </p>
 
           <a
-            className="inline-flex w-fit shrink-0 items-center gap-3 text-[10px] font-bold text-cream transition-colors bg-gradient-to-r from-black/60 via-black/60 to-black/1 pl-1"
+            className="inline-flex w-fit shrink-0 items-center gap-3 text-[10px] font-bold text-cream transition-colors bg-gradient-to-r from-black/60 via-black/60 to-black/1 pl-5 sm:pl-1 "
             href="#contact"
           >
             Get in touch <Arrow />
@@ -196,7 +195,7 @@ export default function Home() {
               DENTAL CARE FOR YOUR SMILE
             </div>
 
-            <h2 className="mb-0 mt-5 font-serif text-[46px] leading-[1.04] tracking-[-.025em] md:text-[60px]">
+            <h2 className="mb-0 mt-5 font-serif text-[40px] leading-[1.04] tracking-[-.025em] md:text-[60px]">
               Care that brings
               <em className="font-normal text-forest"> confidence.</em>
             </h2>
@@ -274,16 +273,13 @@ export default function Home() {
         className="relative overflow-hidden bg-cream px-5 py-[72px] text-center md:py-[95px]"
         id="contact"
       >
-        <span className="absolute right-[12%] top-[12%] text-5xl text-moss/30">
-          ✳
-        </span>
 
         <div className="flex items-center justify-center gap-2.5 text-[8px] font-semibold tracking-[.16em] text-pine/60">
           <span className="h-px w-[22px] bg-moss" />
           WE’RE HERE WHEN YOU’RE READY
         </div>
 
-        <h2 className="mb-4 mt-6 font-serif text-[44px] leading-[1.04] md:text-[60px]">
+        <h2 className="mb-4 mt-6 font-serif text-[40px] leading-[1.04] md:text-[60px]">
           Let’s help you
           <br />
           <em className="font-normal text-forest">love your smile.</em>

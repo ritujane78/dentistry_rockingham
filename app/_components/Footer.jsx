@@ -4,8 +4,8 @@ import Brand from "./Brand";
 
 export default function Footer() {
   return (
-    <footer className="bg-pine px-[8%] pb-5 pt-11 text-paper md:px-[10%] md:pt-[58px]">
-      <div className="grid gap-6 border-b border-white/15 pb-10 md:grid-cols-[1fr_1fr_2fr]">
+    <footer className="bg-pine px-[7%] pb-5 pt-8 text-paper sm:px-[8%] sm:pt-11 md:px-[10%] md:pt-[58px]">
+      <div className="grid gap-5 border-b border-white/15 pb-7 sm:gap-6 sm:pb-10 md:grid-cols-[1fr_1fr_2fr]">
         <Brand light />
 
         <p className="mb-0 font-serif text-[17px] leading-[1.5] text-white/75">
@@ -14,7 +14,7 @@ export default function Footer() {
           Confidence.
         </p>
 
-        <div className="grid grid-cols-2 gap-x-4 gap-y-6 text-[9px] leading-[1.7] text-white/80 sm:grid-cols-3">
+        <div className="grid grid-cols-2 gap-x-5 gap-y-6 text-[9px] leading-[1.7] text-white/80 sm:grid-cols-3 sm:gap-x-4 sm:gap-y-6">
           <div className="flex flex-col gap-2">
             <span className="mb-1 text-[7px] tracking-[.13em] text-white/60">
               COME SAY HELLO
@@ -43,7 +43,7 @@ export default function Footer() {
             <Link href="#contact">Contact us</Link>
           </div>
 
-          <div className="flex flex-col gap-2">
+          <div className="col-span-2 flex flex-col gap-2 sm:col-span-1">
             <span className="mb-1 text-[7px] tracking-[.13em] text-white/60">
               ONLINE
             </span>
@@ -57,7 +57,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="flex justify-between pt-4 text-[7px] tracking-[.13em] text-white/60">
+      <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-3 pt-4 text-[7px] tracking-[.13em] text-white/60 sm:flex-nowrap sm:gap-0">
         <span>© {new Date().getFullYear()} ROCKINGHAM SMILES</span>
 
         <span>
