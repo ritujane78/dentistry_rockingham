@@ -84,7 +84,7 @@ export default function WelcomeOverlay({ children }) {
             </span>
 
             <span className="mt-10 inline-flex items-center gap-3 border border-white/70 bg-white/10 px-6 py-4 text-[11px] font-semibold tracking-[.08em] backdrop-blur-sm transition group-hover:bg-white group-hover:text-pine sm:text-xs">
-              CLICK ANYWHERE TO VIEW OUR HOMEPAGE
+              TAP ANYWHERE TO ENTER
               <Arrow />
             </span>
 
