@@ -1,11 +1,13 @@
+"use client";
 
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { navigation } from "../_data/navigation";
 import Arrow from "./Arrow";
 
-
 function MobileMenuItem({ item, level = 0 }) {
   const hasChildren = item.children?.length > 0;
+  const [isOpen, setIsOpen] = useState(false);
 
   if (!hasChildren) {
     return (
@@ -21,7 +23,11 @@ function MobileMenuItem({ item, level = 0 }) {
   }
 
   return (
-    <details className="group border-b border-pine/10">
+    <details
+      className="border-b border-pine/10"
+      open={isOpen}
+      onToggle={(e) => setIsOpen(e.currentTarget.open)}
+    >
       <summary
         className={`flex cursor-pointer list-none items-center justify-between py-3 text-[12px] font-semibold text-pine [&::-webkit-details-marker]:hidden ${
           level > 0 ? "pl-3" : ""
@@ -29,7 +35,11 @@ function MobileMenuItem({ item, level = 0 }) {
       >
         {item.label}
 
-        <span className="text-moss transition-transform duration-300 group-open:rotate-180">
+        <span
+          className={`inline-block text-moss transition-transform duration-300 ${
+            isOpen ? "rotate-180" : "rotate-0"
+          }`}
+        >
           ↓
         </span>
       </summary>
@@ -43,21 +53,32 @@ function MobileMenuItem({ item, level = 0 }) {
         </Link>
 
         {item.children.map((child) => (
-          <MobileMenuItem
-            key={child.label}
-            item={child}
-            level={level + 1}
-          />
+          <MobileMenuItem key={child.label} item={child} level={level + 1} />
         ))}
       </div>
     </details>
   );
 }
 
-
 export default function MobileNavigation() {
+  const menuRef = useRef(null);
+
+  useEffect(() => {
+    function handleOutsideClick(event) {
+      if (menuRef.current && !menuRef.current.contains(event.target)) {
+        menuRef.current.open = false;
+      }
+    }
+
+    document.addEventListener("click", handleOutsideClick);
+
+    return () => {
+      document.removeEventListener("click", handleOutsideClick);
+    };
+  }, []);
+
   return (
-    <details className="group relative md:hidden">
+    <details ref={menuRef} className="group relative md:hidden">
       <summary
         aria-label="Toggle navigation menu"
         className="flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-full bg-forest text-white"
