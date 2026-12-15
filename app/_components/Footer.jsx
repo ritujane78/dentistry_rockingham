@@ -6,12 +6,12 @@ export default function Footer() {
   return (
     <footer className="bg-pine px-[6%] pb-5 pt-8 text-paper sm:px-[8%] sm:pt-11 md:px-[10%] md:pt-[58px]">
       <div className="grid w-full gap-5 border-b border-white/15 pb-7 sm:gap-30 sm:pb-10 md:grid-cols-[1fr_1fr]">
-      <div className="mb-5">
+      <div className="mb-5 flex items-center justify-center sm:justify-start">
         <Brand light />
       </div>
 
 
-        <div className="grid w-full grid-cols-2 gap-x-5 gap-y-6 text-[12px] leading-[1.7] text-white/80 sm:grid-cols-3 sm:gap-x-10 sm:gap-y-6">
+        <div className="grid w-full grid-cols-2 gap-x-5 gap-y-6 text-[12px] leading-[1.7] text-white/80 sm:grid-cols-2 sm:gap-x-20 sm:gap-y-6 md:w-auto md:justify-self-end">
           <div className="flex flex-col gap-2">
             <span className="mb-1 text-[12px] tracking-[.13em] text-white/60">
               COME SAY HELLO
@@ -40,17 +40,7 @@ export default function Footer() {
             <Link href="#contact">Contact us</Link>
           </div>
 
-          <div className="col-span-2 flex flex-col gap-2 sm:col-span-1">
-            <span className="mb-1 text-[12px] tracking-[.13em] text-white/60">
-              ONLINE
-            </span>
-
-            <a href="https://rockinghamsmiles.org/">
-              rockinghamsmiles.org
-            </a>
-
-            <Link href="#contact">Request a visit</Link>
-          </div>
+        
         </div>
       </div>
 

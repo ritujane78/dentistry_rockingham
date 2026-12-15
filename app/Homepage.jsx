@@ -27,7 +27,7 @@ export default function Home() {
 
       {/* HERO */}
       <section className= "grid bg-cream md:min-h-[570px] md:grid-cols-[46%_54%] md:pl-[3%] lg:min-h-[610px] lg:pl-[4%]">
-        <div className="px-[4%] pb-10 pt-16 md:px-[3%] md:pb-[72px] md:pt-[88px] lg:pt-[104px]">
+        <div className="px-[10%] pb-10 pt-16 md:px-[3%] md:pb-[72px] md:pt-[88px] lg:pt-[104px]">
           <div className="flex items-center gap-2.5 text-[8px] font-semibold tracking-[.16em] text-pine/60">
             <span className="h-px w-[22px] bg-moss" />
             CARE · COMFORT · CONFIDENCE
@@ -176,7 +176,7 @@ export default function Home() {
         className="page-gutter relative isolate w-full overflow-hidden px-[4%] py-6 sm:py-8 md:px-[3%] md:py-10 lg:px-[2%] lg:py-12"
         id="care"
       >
-        <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
+        <div className="page-gutter sm:px-0 flex flex-col justify-between gap-5 md:flex-row md:items-end">
           <div>
             <div className="flex items-center gap-2.5 text-[8px] font-semibold tracking-[.16em] text-pine/60">
               <span className="h-px w-[22px] bg-moss" />
