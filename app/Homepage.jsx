@@ -26,7 +26,7 @@ export default function Home() {
       <Header />
 
       {/* HERO */}
-      <section className="grid bg-cream md:min-h-[570px] md:grid-cols-[46%_54%] md:pl-[3%] lg:min-h-[610px] lg:pl-[4%]">
+      <section className= "page-gutter grid bg-cream md:min-h-[570px] md:grid-cols-[46%_54%] md:pl-[3%] lg:min-h-[610px] lg:pl-[4%]">
         <div className="px-[4%] pb-10 pt-16 md:px-[3%] md:pb-[72px] md:pt-[88px] lg:pt-[104px]">
           <div className="flex items-center gap-2.5 text-[8px] font-semibold tracking-[.16em] text-pine/60">
             <span className="h-px w-[22px] bg-moss" />
@@ -75,7 +75,7 @@ export default function Home() {
           className="relative min-h-[350px] bg-cover bg-center md:min-h-[570px] lg:min-h-[610px]"
           style={{
             backgroundImage:
-              "linear-gradient(110deg,rgba(81,38,56,.30),rgba(155,82,109,.12)),url('https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1800&q=88')",
+              "linear-gradient(110deg,rgba(31,77,58,.30),rgba(47,107,79,.12)),url('https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1800&q=88')",
           }}
         >
           <div className="absolute -top-10 right-5 grid h-[82px] w-[82px] -rotate-6 place-content-center rounded-full bg-moss text-center text-[11px] font-bold leading-[1.4] tracking-[.14em] text-white md:-left-[51px] md:right-auto md:top-[74px] md:h-[104px] md:w-[104px]">
@@ -95,7 +95,7 @@ export default function Home() {
       </section>
 
       {/* TRUST POINTS */}
-      <section className="grid grid-cols-2 gap-x-3 gap-y-4 border-b border-pine/10 px-[5%] py-6 sm:flex sm:min-h-[100px] sm:items-center sm:justify-center sm:gap-7 lg:gap-14">
+      <section className="page-gutter grid grid-cols-2 gap-x-3 gap-y-4 border-b border-pine/10 px-[5%] py-6 sm:flex sm:min-h-[100px] sm:items-center sm:justify-center sm:gap-7 lg:gap-14">
         <div className="flex items-center gap-2.5">
           <span className="grid place-items-center text-xl text-pine">✳︎</span>
           <p className="mb-0 font-serif text-[13px]">Care that listens</p>
@@ -127,7 +127,7 @@ export default function Home() {
 
       <section
         id="about"
-        className="relative isolate flex min-h-[20svh] w-full flex-col justify-between overflow-hidden px-[4%] pt-6 pb-6 sm:min-h-[80svh] sm:py-12 md:px-[3%] md:py-14 lg:min-h-[85svh] lg:px-[2%] lg:py-16"
+        className="page-gutter relative isolate flex min-h-[20svh] w-full flex-col justify-between overflow-hidden pt-6 pb-6 sm:min-h-[80svh] sm:py-12 md:px-[3%] md:py-14 lg:min-h-[85svh] lg:px-[2%] lg:py-16"
       >
         {/* Background image */}
         <div
@@ -151,9 +151,9 @@ export default function Home() {
             <span className="h-px w-[22px] bg-moss" />
             MEET YOUR DENTAL TEAM
           </div>
-          <h2 className="mt-8 w-full rounded-sm px-5 py-4 font-serif text-[clamp(2.25rem,4.5vw,130px)] leading-[1.04] tracking-[-.025em] text-cream sm:px-7 sm:py-5">
+          <h2 className="mt-8 w-full rounded-sm px-5 py-4 font-serif text-[clamp(2.25rem,4.5vw,130px)] leading-[1] tracking-[-.025em] text-cream sm:px-7 sm:py-5">
             Good dentistry begins with{" "}
-            <em className="sm:mt-2 block bg-none sm:px-2 pb-2 pt-0 italic text-[#A64F70] sm:mt-0 sm:inline sm:bg-gradient-to-r sm:from-black/60 sm:via-black/60 sm:to-black/10">
+            <em className="block bg-none sm:px-2 pb-2 pt-0 italic font-extrabold text-forest sm:mt-0 sm:inline sm:bg-gradient-to-r sm:from-black/60">
               good people.
             </em>
           </h2>
@@ -162,11 +162,11 @@ export default function Home() {
         {/* Bottom content */}
         <div className="mt-6 flex flex-col gap-4 sm:mt-8 md:mt-12 md:flex-row md:items-end md:justify-between md:gap-10">
           <p className="mb-0 w-full rounded-sm bg-gradient-to-r from-black/60 via-black/20 to-black/1 px-5 py-4 text-[clamp(18px,2.4vw,35px)] leading-[1.5] text-cream sm:px-7 sm:py-5">
-            <span className="font-extrabold text-[#A64F70]">
+            <span className="font-extrabold text-forest">
               Dr. Atul Agrawal
             </span>
             , DDS, and{" "}
-            <span className="font-extrabold text-[#A64F70]">
+            <span className="font-extrabold text-forest">
               Dr. Nancy Bansal
             </span>
             , DMD, welcome you to Rockingham Smiles. We’re proud to care for our
@@ -185,7 +185,7 @@ export default function Home() {
 
       {/* SERVICES */}
       <section
-        className="relative isolate w-full overflow-hidden px-[4%] py-6 sm:py-8 md:px-[3%] md:py-10 lg:px-[2%] lg:py-12"
+        className="page-gutter relative isolate w-full overflow-hidden px-[4%] py-6 sm:py-8 md:px-[3%] md:py-10 lg:px-[2%] lg:py-12"
         id="care"
       >
         <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
@@ -236,7 +236,7 @@ export default function Home() {
 
       {/* APPROACH */}
       <section
-        className="relative overflow-hidden bg-pine px-5 py-[75px] text-center text-paper md:py-[100px]"
+        className="page-gutter relative overflow-hidden bg-pine px-5 py-[75px] text-center text-paper md:py-[100px]"
         id="approach"
       >
         <span className="absolute -left-1 top-5 font-serif text-[180px] leading-none text-white/5">
@@ -270,7 +270,7 @@ export default function Home() {
 
       {/* CONTACT */}
       <section
-        className="relative overflow-hidden bg-cream px-5 py-[72px] text-center md:py-[95px]"
+        className="page-gutter relative overflow-hidden bg-cream py-[72px] text-center md:py-[95px]"
         id="contact"
       >
 

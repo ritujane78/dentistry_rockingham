@@ -54,8 +54,8 @@ export default function WelcomeOverlay({ children }) {
             className="pointer-events-none object-cover transition-transform duration-700 group-hover:scale-[1.02]"
           />
 
-          {/* Burgundy and dusty rose image overlay */}
-          <span className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#512638]/70 via-[#783B55]/55 to-[#512638]/90" />
+          {/* Deep green image overlay */}
+<span className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#1F4D3A]/70 via-[#2F6B4F]/55 to-[#1F4D3A]/90" />
 
           <span className="pointer-events-none relative z-10 mx-auto flex max-w-3xl flex-col items-center">
             <span className="mb-8 grid h-16 w-16 place-items-center rounded-full border border-white/80 bg-white/10 backdrop-blur-sm">

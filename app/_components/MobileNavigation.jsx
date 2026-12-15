@@ -3,6 +3,7 @@ import Link from "next/link";
 import { navigation } from "../_data/navigation";
 import Arrow from "./Arrow";
 
+
 function MobileMenuItem({ item, level = 0 }) {
   const hasChildren = item.children?.length > 0;
 
@@ -22,13 +23,14 @@ function MobileMenuItem({ item, level = 0 }) {
   return (
     <details className="group border-b border-pine/10">
       <summary
-        className={`flex cursor-pointer list-none items-center justify-between py-3 text-[12px] font-semibold text-pine ${
+        className={`flex cursor-pointer list-none items-center justify-between py-3 text-[12px] font-semibold text-pine [&::-webkit-details-marker]:hidden ${
           level > 0 ? "pl-3" : ""
         }`}
       >
         {item.label}
-        <span className="text-moss transition-transform group-open:rotate-45">
-          +
+
+        <span className="text-moss transition-transform duration-300 group-open:rotate-180">
+          ↓
         </span>
       </summary>
 
@@ -51,6 +53,7 @@ function MobileMenuItem({ item, level = 0 }) {
     </details>
   );
 }
+
 
 export default function MobileNavigation() {
   return (

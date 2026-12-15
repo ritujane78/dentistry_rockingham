@@ -2,13 +2,20 @@
 @import "tailwindcss";
 
 @theme {
-  --color-pine: #512638;
-  --color-forest: #9B526D;
-  --color-sage: #E8CDD6;
-  --color-cream: #FAF5F5;
+  /* Primary greens */
+  --color-pine: #1F4D3A;
+  --color-forest: #2F6B4F;
+  --color-moss: #6B9478;
+  --color-sage: #D5E4D5;
+
+  /* Backgrounds */
+  --color-cream: #F4F7F1;
   --color-paper: #FFFFFF;
-  --color-moss: #B8758C;
 
   --font-sans: var(--font-josefin-sans), sans-serif;
   --font-serif: var(--font-josefin-sans), sans-serif;
+}
+
+@utility page-gutter {
+  padding-inline: 4%;
 }
