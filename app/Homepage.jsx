@@ -150,11 +150,11 @@ export default function Home() {
         {/* Bottom content */}
         <div className="mt-6 flex flex-col gap-4 sm:mt-8 md:mt-12 md:flex-row md:items-end md:justify-between md:gap-10">
           <p className="mb-0 w-full rounded-sm bg-gradient-to-r from-black/60 via-black/20 to-black/1 px-5 py-4 text-[clamp(18px,2.4vw,35px)] leading-[1.5] text-cream sm:px-7 sm:py-5">
-            <span className="font-extrabold text-forest">
+            <span className="whitespace-nowrap font-extrabold text-forest">
               Dr. Atul Agrawal
             </span>
             , DDS, and{" "}
-            <span className="font-extrabold text-forest">
+            <span className="whitespace-nowrap font-extrabold text-forest">
               Dr. Nancy Bansal
             </span>
             , DMD, welcome you to Rockingham Smiles. We’re proud to care for our
