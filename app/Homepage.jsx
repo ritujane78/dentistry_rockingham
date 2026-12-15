@@ -26,7 +26,7 @@ export default function Home() {
       <Header />
 
       {/* HERO */}
-      <section className= "page-gutter grid bg-cream md:min-h-[570px] md:grid-cols-[46%_54%] md:pl-[3%] lg:min-h-[610px] lg:pl-[4%]">
+      <section className= "grid bg-cream md:min-h-[570px] md:grid-cols-[46%_54%] md:pl-[3%] lg:min-h-[610px] lg:pl-[4%]">
         <div className="px-[4%] pb-10 pt-16 md:px-[3%] md:pb-[72px] md:pt-[88px] lg:pt-[104px]">
           <div className="flex items-center gap-2.5 text-[8px] font-semibold tracking-[.16em] text-pine/60">
             <span className="h-px w-[22px] bg-moss" />
@@ -66,7 +66,7 @@ export default function Home() {
         <div
           role="img"
           aria-label="A welcoming dental care team"
-          className="relative min-h-[350px] bg-cover bg-center md:min-h-[570px] lg:min-h-[610px]"
+          className="relative min-h-[350px] w-full bg-[length:115%_100%] bg-right md:min-h-[570px] lg:min-h-[610px]"
           style={{
             backgroundImage:
               "linear-gradient(110deg,rgba(31,77,58,.30),rgba(47,107,79,.12)),url('https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1800&q=88')",

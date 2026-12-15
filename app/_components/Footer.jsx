@@ -4,7 +4,7 @@ import Brand from "./Brand";
 
 export default function Footer() {
   return (
-    <footer className="bg-pine px-[12%] pb-5 pt-8 text-paper sm:px-[8%] sm:pt-11 md:px-[10%] md:pt-[58px]">
+    <footer className="bg-pine px-[6%] pb-5 pt-8 text-paper sm:px-[8%] sm:pt-11 md:px-[10%] md:pt-[58px]">
       <div className="grid w-full gap-5 border-b border-white/15 pb-7 sm:gap-30 sm:pb-10 md:grid-cols-[1fr_1fr]">
       <div className="mb-5">
         <Brand light />
