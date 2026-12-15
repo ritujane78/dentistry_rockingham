@@ -33,7 +33,7 @@ export default function Home() {
             CARE · COMFORT · CONFIDENCE
           </div>
 
-          <h1 className="mb-[22px] mt-[26px] font-serif text-[48px] leading-[.99] tracking-[-.035em] sm:text-[68px] lg:text-[82px]">
+          <h1 className="mb-[22px] mt-[26px] font-serif text-[48px] text-black leading-[.99] tracking-[-.035em] sm:text-[68px] lg:text-[82px]">
             A healthy smile
             <br />
             starts with <em className="font-normal text-forest">trust.</em>
@@ -61,12 +61,6 @@ export default function Home() {
             </a>
           </div>
 
-          <div className="mt-100 hidden items-center gap-3 font-serif text-sm leading-tight text-pine/65 md:flex lg:mt-[74px]">
-            <span className="grid h-10 w-10 place-items-center rounded-full bg-sage text-xl text-pine">
-              ✳︎
-            </span>
-            <span>Care. Comfort. Confidence.</span>
-          </div>
         </div>
 
         <div
@@ -195,7 +189,7 @@ export default function Home() {
               DENTAL CARE FOR YOUR SMILE
             </div>
 
-            <h2 className="mb-0 mt-5 font-serif text-[40px] leading-[1.04] tracking-[-.025em] md:text-[60px]">
+            <h2 className="mb-0 mt-5 font-serif text-[40px] text-black leading-[1.04] tracking-[-.025em] md:text-[60px]">
               Care that brings
               <em className="font-normal text-forest"> confidence.</em>
             </h2>
@@ -279,7 +273,7 @@ export default function Home() {
           WE’RE HERE WHEN YOU’RE READY
         </div>
 
-        <h2 className="mb-4 mt-6 font-serif text-[40px] leading-[1.04] md:text-[60px]">
+        <h2 className="mb-4 mt-6 font-serif text-[40px] text-black leading-[1.04] md:text-[60px]">
           Let’s help you
           <br />
           <em className="font-normal text-forest">love your smile.</em>
