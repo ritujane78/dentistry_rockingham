@@ -55,7 +55,7 @@ export default function WelcomeOverlay({ children }) {
           />
 
           {/* Deep green image overlay */}
-<span className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#1F4D3A]/70 via-[#2F6B4F]/55 to-[#1F4D3A]/90" />
+          <span className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#1F4D3A]/70 via-[#2F6B4F]/55 to-[#1F4D3A]/90" />
 
           <span className="pointer-events-none relative z-10 mx-auto flex max-w-3xl flex-col items-center">
             <span className="mb-8 grid h-16 w-16 place-items-center rounded-full border border-white/80 bg-white/10 backdrop-blur-sm">
@@ -84,7 +84,7 @@ export default function WelcomeOverlay({ children }) {
             </span>
 
             <span className="mt-10 inline-flex items-center gap-3 border border-white/70 bg-white/10 px-6 py-4 text-[11px] font-semibold tracking-[.08em] backdrop-blur-sm transition group-hover:bg-white group-hover:text-pine sm:text-xs">
-              CLICK THE IMAGE TO VIEW OUR HOMEPAGE
+              CLICK ANYWHERE TO VIEW OUR HOMEPAGE
               <Arrow />
             </span>
 
