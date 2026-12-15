@@ -54,15 +54,15 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-3 pt-4 text-[7px] tracking-[.13em] text-white/60 sm:flex-nowrap sm:gap-0">
+      <div className="flex items-center sm:justify-start justify-center pt-4 text-[7px] tracking-[.13em] text-white/60">
         <span>© {new Date().getFullYear()} ROCKINGHAM SMILES</span>
 
-        <span>
+        {/* <span>
           CARE · COMFORT · CONFIDENCE{" "}
           <b className="text-moss">✳</b>
         </span>
 
-        <Link href="#">PRIVACY</Link>
+        <Link href="#">PRIVACY</Link> */}
       </div>
     </footer>
   );
