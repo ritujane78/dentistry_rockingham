@@ -89,32 +89,26 @@ export default function Home() {
       </section>
 
       {/* TRUST POINTS */}
-      <section className="page-gutter grid grid-cols-2 gap-x-3 gap-y-4 border-b border-pine/10 px-[5%] py-6 sm:flex sm:min-h-[100px] sm:items-center sm:justify-center sm:gap-7 lg:gap-14">
+      <section className="page-gutter  gap-x-2 gap-y-4 border-b border-pine/10 py-6 sm:min-h-[100px]  text-[11px] sm:text-xl items-center justify-center sm:gap-7 lg:gap-14 flex">
         <div className="flex items-center gap-2.5">
-          <span className="grid place-items-center text-xl text-pine">✳︎</span>
-          <p className="mb-0 font-serif text-[13px]">Care that listens</p>
+          <span className="grid place-items-center text-pine">✳︎</span>
+          <p className="mb-0 font-serif">Care that listens</p>
         </div>
 
         <span className="hidden h-6 w-px bg-pine/15 sm:block" />
 
         <div className="flex items-center gap-2.5">
-          <span className="text-lg text-moss">♡</span>
-          <p className="mb-0 font-serif text-[13px]">Comfort comes first</p>
+          <span className=" text-moss">♡</span>
+          <p className="mb-0 font-serif">Comfort comes first</p>
         </div>
 
         <span className="hidden h-6 w-px bg-pine/15 sm:block" />
 
         <div className="flex items-center gap-2.5">
-          <span className="text-lg text-moss">✧</span>
-          <p className="mb-0 font-serif text-[13px]">Confident smiles</p>
+          <span className="text-moss">✧</span>
+          <p className="mb-0 font-serif">Confident smiles</p>
         </div>
 
-        <a
-          className="col-span-2 text-[9px] font-semibold tracking-[.12em] text-moss sm:ml-2"
-          href="https://rockinghamsmiles.org/"
-        >
-          ROCKINGHAM SMILES · HARRISONBURG, VA
-        </a>
       </section>
 
       {/* ABOUT / DENTAL TEAM */}
