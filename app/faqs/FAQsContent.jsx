@@ -150,7 +150,7 @@ export default function FAQsContent() {
     <>
       <main>
         {/* Hero */}
-        <section className="bg-cream px-[6%] sm:px-[8%] lg:px-[10%] lg:pt-20">
+        <section className="bg-cream px-[6%] pt-2 sm:px-[8%] lg:px-[10%] lg:pt-20">
           <div className="flex flex-col sm:flex-row sm:gap-15 justufy-center items-center mx-auto max-w-7xl">
             <div>
               <p className="mb-6 text-[10px] font-semibold tracking-[.24em] text-clay sm:text-xs">
@@ -251,7 +251,7 @@ export default function FAQsContent() {
         </section>
 
         {/* Contact CTA */}
-        <section className="bg-pine px-[6%] py-20 text-paper sm:px-[8%] sm:py-24 lg:px-[10%] lg:py-32">
+        <section className="bg-moss px-[6%] py-20 text-paper sm:px-[8%] sm:py-24 lg:px-[10%] lg:py-32">
           <div className="mx-auto flex max-w-7xl flex-col justify-between gap-10 md:flex-row md:items-end">
             <div className="max-w-2xl">
               <p className="mb-6 text-[10px] font-semibold tracking-[.23em] text-paper/60 sm:text-xs">
