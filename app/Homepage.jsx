@@ -189,7 +189,7 @@ export default function Home() {
             </h2>
           </div>
 
-          <div className="mb-1 sm:max-w-full text-[12px] sm:ml-30 leading-[1.9] text-pine/65">
+          <div className="mb-1 sm:max-w-full text-[12px] sm:ml-2 leading-[1.9] text-pine/65">
             We’ll take time to understand what you need and help you feel at
             ease at every step.
           </div>

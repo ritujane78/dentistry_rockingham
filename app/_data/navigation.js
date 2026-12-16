@@ -57,7 +57,7 @@ export const navigation = [
       { label: "Patient-centered care", href: "#approach" },
       { label: "Your first visit", href: "#contact" },
       { label: "Comfort & technology", href: "#approach" },
-      { label: "Frequently asked questions", href: "#contact" },
+      { label: "Frequently asked questions", href: "/faqs" },
     ],
   },
   {
