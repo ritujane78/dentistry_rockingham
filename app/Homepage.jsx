@@ -176,7 +176,7 @@ export default function Home() {
         className="page-gutter relative isolate w-full overflow-hidden px-[4%] py-6 sm:py-8 md:px-[3%] md:py-10 lg:px-[2%] lg:py-12"
         id="care"
       >
-        <div className="page-gutter sm:px-0 flex flex-col justify-between gap-5 md:flex-row md:items-end">
+        <div className="page-gutter sm:px-0 flex flex-col justify-between gap-5">
           <div>
             <div className="flex items-center gap-2.5 text-[8px] font-semibold tracking-[.16em] text-pine/60">
               <span className="h-px w-[22px] bg-moss" />
@@ -189,10 +189,10 @@ export default function Home() {
             </h2>
           </div>
 
-          <p className="mb-1 max-w-[260px] text-[12px] leading-[1.9] text-pine/65">
+          <div className="mb-1 sm:max-w-full text-[12px] sm:ml-30 leading-[1.9] text-pine/65">
             We’ll take time to understand what you need and help you feel at
             ease at every step.
-          </p>
+          </div>
         </div>
 
         <div className="mt-8 grid gap-5 md:grid-cols-3">
