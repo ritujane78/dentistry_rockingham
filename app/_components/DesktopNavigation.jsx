@@ -1,6 +1,7 @@
 
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { navigation } from "../_data/navigation";
@@ -14,6 +15,7 @@ function isActive(item, pathname) {
 
 export default function DesktopNavigation() {
   const pathname = usePathname();
+  const [openDropdown, setOpenDropdown] = useState(null);
 
   return (
     <nav
@@ -22,15 +24,29 @@ export default function DesktopNavigation() {
     >
       {navigation.map((item) => {
         const active = isActive(item, pathname);
+        const hasChildren = item.children?.length > 0;
+        const isOpen = openDropdown === item.label;
 
         return (
           <div
             key={item.label}
-            className="group relative flex h-full items-center"
+            className="relative flex h-full items-center"
+            onMouseEnter={() =>
+              hasChildren && setOpenDropdown(item.label)
+            }
+            onMouseLeave={() => setOpenDropdown(null)}
+            onFocus={() =>
+              hasChildren && setOpenDropdown(item.label)
+            }
+            onBlur={(e) => {
+              if (!e.currentTarget.contains(e.relatedTarget)) {
+                setOpenDropdown(null);
+              }
+            }}
           >
             <Link
               href={item.href}
-              aria-current={item.href === pathname ? "page" : undefined}
+              onClick={() => setOpenDropdown(null)}
               className={`flex items-center gap-2 text-[11px] font-medium transition-colors hover:text-moss hover:underline hover:decoration-moss hover:decoration-1 hover:underline-offset-4 ${
                 active
                   ? "text-moss underline decoration-moss decoration-1 underline-offset-4"
@@ -39,10 +55,10 @@ export default function DesktopNavigation() {
             >
               {item.label}
 
-              {item.children?.length > 0 && (
+              {hasChildren && (
                 <span
-                  className={`text-[10px] transition-transform duration-200 group-hover:rotate-180 ${
-                    active ? "text-moss" : "text-moss"
+                  className={`text-[10px] text-moss transition-transform duration-200 ${
+                    isOpen ? "rotate-180" : ""
                   }`}
                 >
                   ↓
@@ -50,10 +66,12 @@ export default function DesktopNavigation() {
               )}
             </Link>
 
-            {item.children?.length > 0 && (
+            {hasChildren && (
               <DesktopDropdown
                 items={item.children}
                 pathname={pathname}
+                isOpen={isOpen}
+                onClose={() => setOpenDropdown(null)}
               />
             )}
           </div>

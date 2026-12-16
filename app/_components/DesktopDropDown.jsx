@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 
 function isActive(item, pathname) {
@@ -7,7 +6,7 @@ function isActive(item, pathname) {
   return item.children?.some((child) => isActive(child, pathname)) ?? false;
 }
 
-function DropdownItem({ item, pathname }) {
+function DropdownItem({ item, pathname, closed, onClose }) {
   const hasChildren = item.children?.length > 0;
   const active = isActive(item, pathname);
   const current = item.href === pathname;
@@ -16,11 +15,10 @@ function DropdownItem({ item, pathname }) {
     <div className="group/item relative">
       <Link
         href={item.href}
+        onclick={onClose}
         aria-current={current ? "page" : undefined}
         className={`flex items-center justify-between gap-3 px-4 py-3 transition-colors ${
-          active
-            ? "bg-sage"
-            : "hover:bg-sage"
+          active ? "bg-sage" : "hover:bg-sage"
         }`}
       >
         <span>
@@ -39,9 +37,7 @@ function DropdownItem({ item, pathname }) {
           )}
         </span>
 
-        {hasChildren && (
-          <span className="text-lg text-moss">›</span>
-        )}
+        {hasChildren && <span className="text-lg text-moss">›</span>}
       </Link>
 
       {hasChildren && (
@@ -51,6 +47,8 @@ function DropdownItem({ item, pathname }) {
               key={child.label}
               item={child}
               pathname={pathname}
+              closed={closed}
+              onClose={onClose}
             />
           ))}
         </div>
@@ -59,15 +57,23 @@ function DropdownItem({ item, pathname }) {
   );
 }
 
-export default function DesktopDropdown({ items, pathname }) {
+export default function DesktopDropdown({ items, pathname, isOpen, onClose }) {
   return (
-    <div className="invisible absolute left-0 top-full z-50 w-[310px] translate-y-2 pt-3 opacity-0 transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+    <div
+      className={`absolute left-0 top-full z-50 w-[310px] pt-3 transition-all duration-200 ${
+        isOpen
+          ? "visible translate-y-0 opacity-100"
+          : "invisible translate-y-2 opacity-0"
+      }`}
+    >
       <div className="border border-pine/10 bg-paper p-2 shadow-[0_18px_45px_rgba(113,61,80,0.13)]">
         {items.map((item) => (
           <DropdownItem
             key={item.label}
             item={item}
             pathname={pathname}
+            closed={closed}
+            onClose={onClose}
           />
         ))}
       </div>
