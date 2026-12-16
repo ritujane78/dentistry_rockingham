@@ -58,17 +58,26 @@ export default function WelcomeOverlay({ children }) {
           <span className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#1F4D3A]/70 via-[#2F6B4F]/55 to-[#1F4D3A]/90" />
 
           <span className="pointer-events-none relative z-10 mx-auto flex max-w-3xl flex-col items-center">
-            <span className="mb-8 grid h-16 w-16 place-items-center rounded-full border border-white/80 bg-white/10 backdrop-blur-sm">
+            <span className="relative mb-8 grid h-13 w-13 shrink-0 place-items-center rounded-full border border-white/80 bg-white/10 backdrop-blur-sm">
               <svg
                 viewBox="0 0 40 40"
-                className="h-11 w-11 fill-none stroke-white stroke-[1.8]"
+                className="h-10 w-10 fill-none stroke-[#F4F7F1] stroke-[1.8]"
                 aria-hidden="true"
               >
-                <path d="M4 27 15 10l7 10 4-5 10 12" />
-                <path d="M16 20c0-3 2-5 5-5s5 2 5 5c0 4-2 6-3 9-.5 1-1 1-2 1s-1.5 0-2-1c-1-3-3-5-3-9Z" />
+                {/* Mountain outline */}
+                <path d="M2 27 L16 2 L31 27 L35 20 L39 27" />
+
+                {/* Smiling face */}
+                <g className="smile-face">
+                  <circle cx="16" cy="19" r="8" />
+                  <path
+                    className="smile-line"
+                    d="M12 21 Q16 26 20 21"
+                    strokeLinecap="round"
+                  />
+                </g>
               </svg>
             </span>
-
             <span className="mb-4 text-[10px] font-semibold tracking-[.28em] text-white/85 sm:text-xs">
               CARE · COMFORT · CONFIDENCE
             </span>

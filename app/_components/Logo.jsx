@@ -1,12 +1,30 @@
 export default function Logo({ className = "h-7 w-7" }) {
   return (
-    <svg
-      viewBox="0 0 40 40"
-      className={`${className} fill-none stroke-current stroke-[1.8]`}
-      aria-hidden="true"
-    >
-      <path d="M4 27 15 10l7 10 4-5 10 12" />
-      <path d="M16 20c0-3 2-5 5-5s5 2 5 5c0 4-2 6-3 9-.5 1-1 1-2 1s-1.5 0-2-1c-1-3-3-5-3-9Z" />
+    <svg viewBox="0 0 40 40" className={className} aria-hidden="true">
+      {/* Circular green background */}
+      <circle cx="20" cy="20" r="20" fill="#1F4D3A" />
+
+      {/* Mountain outline */}
+      <path
+        d="M2 27 L16 2 L31 27 L35 20 L39 27"
+        fill="none"
+        stroke="#F4F7F1"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+
+      {/* Smiling face */}
+      <g fill="none" stroke="#F4F7F1" strokeWidth="1.8">
+        <circle cx="16" cy="19" r="8" />
+
+        {/* Smile */}
+        <path
+          className="smile-line"
+          d="M12 21 Q16 26 20 21"
+          strokeLinecap="round"
+        />
+      </g>
     </svg>
   );
 }
