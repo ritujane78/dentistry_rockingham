@@ -11,7 +11,7 @@ export default function Brand({ light = false }) {
       }`}
     >
       <span
-        className={`grid h-9 w-9 bg-pine place-items-center rounded-full border ${
+        className={`grid h-9 w-9 bg-pine place-items-center rounded-full  ${
           light ? "border-paper" : "border-pine"
         }`}
       >
@@ -19,9 +19,9 @@ export default function Brand({ light = false }) {
       </span>
 
       <span>
-        ROCKINGHAM
-        <small className="mt-1 block text-[7px] font-medium tracking-[.18em]">
-          SMILES · HARRISONBURG, VA
+        ROCKINGHAM SMILES
+        <small className="text-end mt-1 block text-[7px] font-medium tracking-[.18em]">
+          HARRISONBURG, VA
         </small>
       </span>
     </Link>

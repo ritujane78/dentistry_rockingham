@@ -1,30 +1,19 @@
-export default function Logo({ className = "h-7 w-7" }) {
+
+import Image from "next/image";
+
+export default function Logo() {
   return (
-    <svg viewBox="0 0 40 40" className={className} aria-hidden="true">
-      {/* Circular green background */}
-      <circle cx="20" cy="20" r="20" fill="#1F4D3A" />
-
-      {/* Mountain outline */}
-      <path
-        d="M2 27 L16 2 L31 27 L35 20 L39 27"
-        fill="none"
-        stroke="#F4F7F1"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-
-      {/* Smiling face */}
-      <g fill="none" stroke="#F4F7F1" strokeWidth="1.8">
-        <circle cx="16" cy="19" r="8" />
-
-        {/* Smile */}
-        <path
-          className="smile-line"
-          d="M12 21 Q16 26 20 21"
-          strokeLinecap="round"
+    <div className="flex min-w-0 items-center gap-3">
+      <div className="relative h-11 w-11 shrink-0 overflow-hidden rounded-full">
+        <Image
+          src="/logo.png"
+          alt="Rockingham Smiles"
+          fill
+          priority
+          sizes="56px"
+          className="rounded-full object-contain"
         />
-      </g>
-    </svg>
+      </div>
+    </div>
   );
 }

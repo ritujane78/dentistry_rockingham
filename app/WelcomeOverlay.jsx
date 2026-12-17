@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useState } from "react";
 import Arrow from "./_components/Arrow";
+import Logo from "./_components/Logo";
 
 export default function WelcomeOverlay({ children }) {
   const [isLeaving, setIsLeaving] = useState(false);
@@ -59,33 +60,16 @@ export default function WelcomeOverlay({ children }) {
 
           <span className="pointer-events-none relative z-10 mx-auto flex max-w-3xl flex-col items-center">
             <span className="relative mb-8 grid h-13 w-13 shrink-0 place-items-center rounded-full border border-white/80 bg-white/10 backdrop-blur-sm">
-              <svg
-                viewBox="0 0 40 40"
-                className="h-10 w-10 fill-none stroke-[#F4F7F1] stroke-[1.8]"
-                aria-hidden="true"
-              >
-                {/* Mountain outline */}
-                <path d="M2 27 L16 2 L31 27 L35 20 L39 27" />
-
-                {/* Smiling face */}
-                <g className="smile-face">
-                  <circle cx="16" cy="19" r="8" />
-                  <path
-                    className="smile-line"
-                    d="M12 21 Q16 26 20 21"
-                    strokeLinecap="round"
-                  />
-                </g>
-              </svg>
-            </span>
-            <span className="mb-4 text-[10px] font-semibold tracking-[.28em] text-white/85 sm:text-xs">
-              CARE · COMFORT · CONFIDENCE
+              <Logo />
             </span>
 
             <span className="font-serif text-5xl leading-[1.02] tracking-[-.03em] sm:text-7xl md:text-8xl">
               Rockingham
               <br />
               <em className="font-normal">Smiles</em>
+            </span>
+            <span className="mb-4 mt-4 text-[10px] font-semibold tracking-[.28em] text-white/85 sm:text-xs">
+              CARE · COMFORT · CONFIDENCE
             </span>
 
             <span className="mt-6 max-w-lg text-sm leading-7 text-white/85 sm:text-base">
