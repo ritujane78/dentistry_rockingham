@@ -11,7 +11,7 @@ export default function Brand({ light = false }) {
       }`}
     >
       <span
-        className={`grid h-9 w-9 bg-pine place-items-center rounded-full  ${
+        className={`grid h-10 w-10 bg-pine place-items-center rounded-full  ${
           light ? "border-paper" : "border-pine"
         }`}
       >
