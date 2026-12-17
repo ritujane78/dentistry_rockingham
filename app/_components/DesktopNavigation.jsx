@@ -17,6 +17,10 @@ export default function DesktopNavigation() {
   const pathname = usePathname();
   const [openDropdown, setOpenDropdown] = useState(null);
 
+  function closeDropdown() {
+    setOpenDropdown(null);
+  }
+
   return (
     <nav
       aria-label="Main navigation"
@@ -31,22 +35,22 @@ export default function DesktopNavigation() {
           <div
             key={item.label}
             className="relative flex h-full items-center"
-            onMouseEnter={() =>
-              hasChildren && setOpenDropdown(item.label)
-            }
-            onMouseLeave={() => setOpenDropdown(null)}
-            onFocus={() =>
-              hasChildren && setOpenDropdown(item.label)
-            }
+            onMouseEnter={() => {
+              if (hasChildren) setOpenDropdown(item.label);
+            }}
+            onMouseLeave={closeDropdown}
+            onFocus={() => {
+              if (hasChildren) setOpenDropdown(item.label);
+            }}
             onBlur={(e) => {
               if (!e.currentTarget.contains(e.relatedTarget)) {
-                setOpenDropdown(null);
+                closeDropdown();
               }
             }}
           >
             <Link
               href={item.href}
-              onClick={() => setOpenDropdown(null)}
+              onClick={closeDropdown}
               className={`flex items-center gap-2 text-[11px] font-medium transition-colors hover:text-moss hover:underline hover:decoration-moss hover:decoration-1 hover:underline-offset-4 ${
                 active
                   ? "text-moss underline decoration-moss decoration-1 underline-offset-4"
@@ -57,7 +61,7 @@ export default function DesktopNavigation() {
 
               {hasChildren && (
                 <span
-                  className={`text-[10px] text-moss transition-transform duration-200 ${
+                  className={`inline-block text-[10px] text-moss transition-transform duration-200 ${
                     isOpen ? "rotate-180" : ""
                   }`}
                 >
@@ -71,7 +75,7 @@ export default function DesktopNavigation() {
                 items={item.children}
                 pathname={pathname}
                 isOpen={isOpen}
-                onClose={() => setOpenDropdown(null)}
+                onClose={closeDropdown}
               />
             )}
           </div>
