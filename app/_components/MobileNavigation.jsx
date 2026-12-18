@@ -177,20 +177,20 @@ export default function MobileNavigation() {
   return (
     <div ref={menuRef} className="relative md:hidden">
       <button
-        type="button"
-        aria-label="Toggle navigation menu"
-        aria-expanded={menuOpen}
-        onClick={() => {
-          if (menuOpen) {
-            closeAll();
-          } else {
-            setMenuOpen(true);
-          }
-        }}
-        className="flex h-10 w-10 items-center justify-center border rounded-full text-xl text-forest"
-      >
-        {menuOpen ? "×" : "☰"}
-      </button>
+  type="button"
+  aria-label="Toggle navigation menu"
+  aria-expanded={menuOpen}
+  onClick={() => {
+    if (menuOpen) {
+      closeAll();
+    } else {
+      setMenuOpen(true);
+    }
+  }}
+  className="flex h-9 w-9 items-center justify-center border text-xl font-extrabold leading-none text-forest"
+>
+  {menuOpen ? "×" : "☰"}
+</button>
 
       {menuOpen && (
         <div className="absolute right-0 top-full z-50 mt-4 max-h-[75vh] w-[min(88vw,360px)] overflow-y-auto border border-pine/10 bg-paper p-4 shadow-xl">
