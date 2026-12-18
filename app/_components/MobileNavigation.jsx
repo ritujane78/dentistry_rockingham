@@ -187,7 +187,7 @@ export default function MobileNavigation() {
             setMenuOpen(true);
           }
         }}
-        className="flex h-10 w-10 items-center justify-center rounded-full bg-forest text-xl text-white"
+        className="flex h-10 w-10 items-center justify-center text-xl text-forest"
       >
         {menuOpen ? "×" : "☰"}
       </button>
