@@ -140,7 +140,7 @@ export default function Home() {
 
         {/* Top content */}
         <div>
-          <div className="sm:mt-20 flex items-center justify-center gap-2.5 text-[12px] font-semibold tracking-[.16em] text-pine/60">
+          <div className="flex items-center justify-center gap-2.5 text-[12px] font-semibold tracking-[.16em] text-pine/60">
             <span className="h-px w-[22px] bg-moss" />
             MEET YOUR DENTAL TEAM
           </div>
