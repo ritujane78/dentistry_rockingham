@@ -165,14 +165,14 @@ export default function Home() {
             , DMD, welcome you to Rockingham Smiles. We’re proud to care for our
             Harrisonburg community with a focus on care, comfort, and
             confidence.
-          </p>
-
           <a
-            className="inline-flex items-center justify-center gap-3 text-[12px] font-bold text-black transition-colors "
+            className="flex items-center justify-center md:justify-end mt-10 text-right gap-3 text-[12px] font-bold text-black transition-colors "
             href="#contact"
           >
             Get in touch <Arrow />
           </a>
+          </p>
+
         </div>
       </section>
 
