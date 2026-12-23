@@ -1,6 +1,8 @@
 import Header from "./_components/Header";
 import Footer from "./_components/Footer";
 import Arrow from "./_components/Arrow";
+import CircularPortraitGallery from "./_components/CircularPortraitGallery";
+import Image from "next/image";
 
 const services = [
   [
@@ -22,68 +24,71 @@ const services = [
 
 export default function Home() {
   return (
-    <main className="bg-paper font-sans text-pine">
+    <main className="bg-paper font-sans text-pine text-ce">
       <Header />
 
       {/* HERO */}
-      <section className= "grid bg-cream md:min-h-[570px] md:grid-cols-[46%_54%] md:pl-[3%] lg:min-h-[610px] lg:pl-[4%]">
-        <div className="px-[10%] pb-10 pt-16 md:px-[3%] md:pb-[72px] md:pt-[88px] lg:pt-[104px]">
-          <div className="flex items-center gap-2.5 text-[8px] font-semibold tracking-[.16em] text-pine/60">
-            <span className="h-px w-[22px] bg-moss" />
+      <section className="grid bg-cream md:min-h-[570px] md:grid-cols-[46%_54%] md:pl-[3%] lg:min-h-[610px] lg:pl-[4%]">
+        {/* TEXT CONTENT */}
+        <div className="px-[10%] pb-10 pt-4  md:px-[3%] md:pb-[72px] md:pt-[88px] lg:pt-[104px]">
+          <div className="flex items-center gap-2.5 text-[10px] font-semibold tracking-[.16em] text-pine/60">
+            <span className="sm:ml-0 ml-10 h-px w-[22px] bg-moss" />
             CARE · COMFORT · CONFIDENCE
           </div>
 
-          <h1 className="mb-[22px] mt-[26px] font-serif text-[48px] text-black leading-[.99] tracking-[-.035em] sm:text-[68px] lg:text-[82px]">
-            A healthy smile
+          <h1 className="mb-[22px] mt-[26px] font-serif text-[48px] text-center sm:text-left text-black leading-[.99] tracking-[-.035em] sm:text-[68px] lg:text-[82px]">
+            Where Your
             <br />
-            starts with <em className="font-normal text-forest">trust.</em>
+            Smile Comes <em className="font-normal text-forest">First</em>
           </h1>
 
-          <p className="max-w-[350px] text-[13px] leading-[1.85] text-pine/65">
-            At Rockingham Smiles, we want every visit to feel comfortable and
-            personal. Our team is here to listen, answer your questions, and
-            care for your smile with confidence.
+          <div className="relative -mx-[10%] mb-7 min-h-[350px] overflow-hidden md:hidden">
+            <CircularPortraitGallery />
+          </div>
+
+          <p className="max-w-[350px] sm:max-w-full text-[22px] leading-[1.85] text-pine/65">
+            At Rockingham Smiles, we believe great dental care starts with
+            listening. Our friendly team takes the time to understand your
+            needs, make you feel at ease, and provide personalized care to keep
+            your smile healthy and confident.
           </p>
 
-          <div className="mt-7 flex flex-wrap items-center gap-x-7 gap-y-4">
+          <div className="mt-7 flex flex-wrap items-center md:justify-start justify-center gap-x-7 gap-y-4">
             <a
-              className="inline-flex items-center gap-5 bg-forest px-5 py-4 text-[11px] font-semibold text-white transition-colors hover:bg-pine"
+              className="inline-flex items-center gap-5 bg-forest px-5 py-4 text-[100%] font-semibold text-white transition-colors hover:bg-pine"
               href="tel:+15404333747"
             >
               Call our office <Arrow />
             </a>
 
             <a
-              className="inline-flex items-center gap-3 text-[10px] font-semibold"
+              className="inline-flex items-center gap-3 text-[100%] font-semibold"
               href="#care"
             >
               Explore our care <span className="text-base">↓</span>
             </a>
           </div>
-
         </div>
 
-        <div
-          role="img"
-          aria-label="A welcoming dental care team"
-          className="relative min-h-[350px] w-full bg-[length:115%_100%] bg-right md:min-h-[570px] lg:min-h-[610px]"
-          style={{
-            backgroundImage:
-              "linear-gradient(110deg,rgba(31,77,58,.30),rgba(47,107,79,.12)),url('https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1800&q=88')",
-          }}
-        >
-          <div className="absolute -top-10 right-5 grid h-[82px] w-[82px] -rotate-6 place-content-center rounded-full bg-moss text-center text-[11px] font-bold leading-[1.4] tracking-[.14em] text-white md:-left-[51px] md:right-auto md:top-[74px] md:h-[104px] md:w-[104px]">
+        {/* GALLERY - DESKTOP ONLY */}
+        <div className="relative hidden min-h-[390px] w-full overflow-hidden bg-cream md:block md:min-h-[570px] lg:min-h-[610px]">
+          <div className="flex h-full min-h-[570px] items-center px-[3%] pt-8 lg:min-h-[610px]">
+            <CircularPortraitGallery />
+          </div>
+
+          {/* Decorative badge */}
+          <div className="absolute right-5 top-3 z-20 grid h-[82px] w-[82px] -rotate-6 place-content-center rounded-full bg-pine text-center text-[11px] font-bold leading-[1.4] tracking-[.14em] text-white md:left-3 md:right-auto md:top-5 md:h-[104px] md:w-[104px]">
             YOUR
             <br />
             SMILE
             <br />
             MATTERS
-            <br />
           </div>
 
-          <div className="absolute inset-x-6 bottom-5 flex justify-between text-[9px] tracking-[.08em] text-white drop-shadow">
+          {/* Bottom caption */}
+          <div className="absolute inset-x-6 bottom-3 z-20 flex justify-between text-[9px] tracking-[.08em] text-pine/80">
             <span>HARRISONBURG, VIRGINIA</span>
-            <span>Care · Comfort · Confidence</span>
+            <span>CARE · COMFORT · CONFIDENCE</span>
           </div>
         </div>
       </section>
@@ -108,7 +113,6 @@ export default function Home() {
           <span className="text-moss">✧</span>
           <p className="mb-0 font-serif">Confident smiles</p>
         </div>
-
       </section>
 
       {/* ABOUT / DENTAL TEAM */}
@@ -118,30 +122,31 @@ export default function Home() {
         className="page-gutter relative isolate flex min-h-[20svh] w-full flex-col justify-between overflow-hidden pt-6 pb-6 sm:min-h-[80svh] sm:py-12 md:px-[3%] md:py-14 lg:min-h-[85svh] lg:px-[2%] lg:py-16"
       >
         {/* Background image */}
-        <div
+        <Image
+          src="/rs-hero.png"
+          alt=""
+          fill
+          priority
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 -z-2 scale-105 bg-cover bg-center blur-sm"
-          style={{
-            backgroundImage:
-              "url('https://images.unsplash.com/photo-1777331903190-341a3dd0441b?auto=format&fit=crop&w=1800&q=85')",
-          }}
+          className="pointer-events-none -z-20 object-cover blur-md object-[75%_45%]
+    sm:object-[70%_25%]"
         />
 
-        {/* Full-section black gradient overlay */}
+        {/* Full-section white gradient overlay */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 -z-1 bg-gradient-to-r from-black/90 via-black/65 to-black/20"
+          className="pointer-events-none absolute inset-0 -z-1 bg-gradient-to-r from-cream/90 via-cream/65 to-cream/20"
         />
 
         {/* Top content */}
         <div>
-          <div className="flex items-center gap-2.5 text-[8px] font-bold tracking-[.16em] text-cream/70 ">
+          <div className="flex items-center justify-center gap-2.5 text-[12px] font-semibold tracking-[.16em] text-pine/60">
             <span className="h-px w-[22px] bg-moss" />
             MEET YOUR DENTAL TEAM
           </div>
-          <h2 className="mt-8 w-full rounded-sm px-5 py-4 font-serif text-[clamp(2.25rem,4.5vw,130px)] leading-[1] tracking-[-.025em] text-cream sm:px-7 sm:py-5">
+          <h2 className="text-center w-full rounded-sm px-5 py-4 font-serif text-[clamp(2.25rem,4.5vw,130px)] leading-[1] tracking-[-.025em] text-black sm:px-7 sm:py-5 ">
             Good dentistry begins with{" "}
-            <em className="block bg-none sm:px-2 pb-2 pt-0 italic font-extrabold text-forest sm:mt-0 sm:inline sm:bg-gradient-to-r sm:from-black/60">
+            <em className="block bg-none sm:px-2 pb-2 pt-0 italic font-extrabold text-forest sm:mt-0 sm:inline ">
               good people.
             </em>
           </h2>
@@ -149,7 +154,7 @@ export default function Home() {
 
         {/* Bottom content */}
         <div className="mt-6 flex flex-col gap-4 sm:mt-8 md:mt-12 md:flex-row md:items-end md:justify-between md:gap-10">
-          <p className="mb-0 w-full rounded-sm bg-gradient-to-r from-black/60 via-black/20 to-black/1 px-5 py-4 text-[clamp(18px,2.4vw,35px)] leading-[1.5] text-cream sm:px-7 sm:py-5">
+          <p className="mb-0 rounded-sm text-center  px-5 py-4 text-[clamp(18px,2.4vw,35px)] leading-[1.5] text-black sm:px-7 sm:py-5">
             <span className="whitespace-nowrap font-extrabold text-forest">
               Dr. Atul Agrawal
             </span>
@@ -163,7 +168,7 @@ export default function Home() {
           </p>
 
           <a
-            className="inline-flex w-fit shrink-0 items-center gap-3 text-[10px] font-bold text-cream transition-colors bg-gradient-to-r from-black/60 via-black/60 to-black/1 pl-5 sm:pl-1 "
+            className="inline-flex items-center justify-center gap-3 text-[12px] font-bold text-black transition-colors "
             href="#contact"
           >
             Get in touch <Arrow />
@@ -173,36 +178,36 @@ export default function Home() {
 
       {/* SERVICES */}
       <section
-        className="page-gutter relative isolate w-full overflow-hidden px-[4%] py-6 sm:py-8 md:px-[3%] md:py-10 lg:px-[2%] lg:py-12"
+        className="page-gutter relative isolate w-full overflow-hidden px-[4%] py-6 sm:py-8 md:px-[3%] md:py-10 lg:px-[2%] lg:py-12 text-center"
         id="care"
       >
         <div className="page-gutter sm:px-0 flex flex-col justify-between gap-5">
           <div>
-            <div className="flex items-center gap-2.5 text-[8px] font-semibold tracking-[.16em] text-pine/60">
+            <div className="flex items-center justify-center gap-2.5 text-[12px] font-semibold tracking-[.16em] text-pine/60">
               <span className="h-px w-[22px] bg-moss" />
               DENTAL CARE FOR YOUR SMILE
             </div>
 
-            <h2 className="mb-0 mt-5 font-serif text-[40px] text-black leading-[1.04] tracking-[-.025em] md:text-[60px]">
+            <h2 className="mb-0 mt-5 font-serif text-[40px] text-center text-black leading-[1.04] tracking-[-.025em] md:text-[60px]">
               Care that brings
               <em className="font-normal text-forest"> confidence.</em>
             </h2>
           </div>
 
-          <div className="mb-1 sm:max-w-full text-[12px] sm:ml-2 leading-[1.9] text-pine/65">
+          <div className="mb-1 max-w-full text-[20px] sm:ml-2 leading-[1.9] text-pine/65 ">
             We’ll take time to understand what you need and help you feel at
             ease at every step.
           </div>
         </div>
 
-        <div className="mt-8 grid gap-5 md:grid-cols-3">
+        <div className="mt-8 grid gap-5 md:grid-cols-3 text-[50px]">
           {services.map(([number, title, text]) => (
             <a
               href="#"
               key={number}
               className="group flex min-h-[250px] flex-col bg-paper p-7 transition hover:-translate-y-1 hover:shadow-lg lg:p-9"
             >
-              <div className="flex items-center justify-between text-[8px] tracking-[.11em] text-pine/50">
+              <div className="flex items-center justify-between text-[12px] tracking-[.11em] text-pine/50">
                 <span>{number} / 03</span>
               </div>
 
@@ -210,7 +215,7 @@ export default function Home() {
                 {title}
               </h3>
 
-              <p className="mb-5 max-w-[240px] text-[10px] leading-[1.7] text-pine/60">
+              <p className="mb-5 max-w-full text-[15px] leading-[1.7] text-pine/60">
                 {text}
               </p>
 
@@ -231,7 +236,7 @@ export default function Home() {
           “
         </span>
 
-        <div className="relative flex items-center justify-center gap-2.5 text-[8px] font-semibold tracking-[.16em] text-white/70">
+        <div className="relative flex items-center justify-center gap-2.5 text-[12px] font-semibold tracking-[.16em] text-white/70">
           <span className="h-px w-[22px] bg-moss" />A WARM WELCOME IN
           HARRISONBURG
         </div>
@@ -261,8 +266,7 @@ export default function Home() {
         className="page-gutter relative overflow-hidden bg-cream py-[72px] text-center md:py-[95px]"
         id="contact"
       >
-
-        <div className="flex items-center justify-center gap-2.5 text-[8px] font-semibold tracking-[.16em] text-pine/60">
+        <div className="flex items-center justify-center gap-2.5 text-[12px] font-semibold tracking-[.16em] text-pine/60">
           <span className="h-px w-[22px] bg-moss" />
           WE’RE HERE WHEN YOU’RE READY
         </div>

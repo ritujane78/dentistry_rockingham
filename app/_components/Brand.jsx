@@ -6,12 +6,12 @@ export default function Brand({ light = false }) {
     <Link
       href="/"
       aria-label="Rockingham Smiles home"
-      className={`flex items-center gap-2.5 text-[13px] font-bold tracking-[.12em] ${
+      className={`flex items-center gap-2.5 text-[12px] font-bold tracking-[.12em] ${
         light ? "text-paper" : "text-pine"
       }`}
     >
       <span
-        className={`grid h-10 w-10 bg-pine place-items-center rounded-full  ${
+        className={`grid h-12 w-12 bg-pine place-items-center rounded-full  ${
           light ? "border-paper" : "border-pine"
         }`}
       >
@@ -20,7 +20,7 @@ export default function Brand({ light = false }) {
 
       <span>
         ROCKINGHAM SMILES
-        <small className="text-end mt-1 block text-[7px] font-medium tracking-[.18em]">
+        <small className="text-end mt-1 block text-[10px] font-medium tracking-[.18em]">
           HARRISONBURG, VA
         </small>
       </span>

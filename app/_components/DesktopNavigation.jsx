@@ -51,7 +51,7 @@ export default function DesktopNavigation() {
             <Link
               href={item.href}
               onClick={closeDropdown}
-              className={`flex items-center gap-2 text-[11px] font-medium transition-colors hover:text-moss hover:underline hover:decoration-moss hover:decoration-1 hover:underline-offset-4 ${
+              className={`flex items-center gap-2 text-[15px] font-bold transition-colors hover:text-moss hover:underline hover:decoration-moss hover:decoration-1 hover:underline-offset-4 ${
                 active
                   ? "text-moss underline decoration-moss decoration-1 underline-offset-4"
                   : "text-pine/75"

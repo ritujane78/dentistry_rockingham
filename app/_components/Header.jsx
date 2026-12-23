@@ -7,13 +7,8 @@ import Arrow from "./Arrow";
 export default function Header() {
   return (
     <>
-      <div className="flex h-[34px] items-center justify-center gap-2 bg-pine px-3 text-center text-[9px] tracking-[.08em] text-white sm:text-[10px]">
-        CARE · COMFORT · CONFIDENCE
-        <span className="text-moss">·</span>
-        HARRISONBURG, VIRGINIA
-      </div>
 
-      <header className="relative z-40 flex h-[76px] items-center justify-between border-b border-pine/[0.06] bg-cream px-[6%] lg:h-[86px] lg:px-[7.2%]">
+      <header className="relative z-40 flex h-[76px] items-center justify-between border-b border-pine/[0.06] bg-cream px-[6%] md:h-[96px] lg:px-[7.2%]">
         <Brand />
 
         <Navbar />

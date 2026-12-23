@@ -1,0 +1,249 @@
+
+.gallery {
+  position: relative;
+  width: 100%;
+  max-width: 680px;
+  margin-inline: auto;
+}
+
+.galleryStage {
+  position: relative;
+  width: 100%;
+  padding-inline: clamp(30px, 7%, 55px);
+}
+
+.galleryButton {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: clamp(340px, 43vw, 560px);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+/* Portrait cards */
+.card {
+  position: absolute;
+  overflow: hidden;
+  border: 4px solid #F4F7F1;
+  border-radius: 9px;
+  box-shadow: 0 15px 35px rgb(0 0 0 / 16%);
+  transition:
+    top 750ms ease,
+    left 750ms ease,
+    right 750ms ease,
+    bottom 750ms ease,
+    width 750ms ease,
+    height 750ms ease,
+    transform 750ms ease;
+}
+
+/* Background images are blurred */
+.photo {
+  object-fit: cover;
+  filter: blur(4px);
+  transform: scale(1.08);
+  transition: filter 600ms ease, transform 600ms ease;
+}
+
+/* Foreground portrait stays sharp */
+.slot0 .photo {
+  filter: blur(0);
+  transform: scale(1);
+}
+
+/* Foreground */
+.slot0 {
+  z-index: 5;
+  top: 8%;
+  left: 23%;
+  width: 55%;
+  height: 84%;
+  transform: rotate(0deg);
+}
+
+/* Background portraits */
+.slot1 {
+  z-index: 4;
+  top: 1%;
+  left: 1%;
+  width: 46%;
+  height: 66%;
+  transform: rotate(-7deg);
+}
+
+.slot2 {
+  z-index: 3;
+  top: 5%;
+  right: 1%;
+  width: 45%;
+  height: 66%;
+  transform: rotate(7deg);
+}
+
+.slot3 {
+  z-index: 2;
+  bottom: 0;
+  left: 5%;
+  width: 45%;
+  height: 64%;
+  transform: rotate(5deg);
+}
+
+.slot4 {
+  z-index: 1;
+  right: 5%;
+  bottom: 0;
+  width: 45%;
+  height: 64%;
+  transform: rotate(-6deg);
+}
+
+/* CLICK ME overlay */
+.clickText {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: rgb(255 255 255 / 55%);
+  font-size: clamp(18px, 3.2vw, 43px);
+  font-weight: 900;
+  letter-spacing: -0.06em;
+  white-space: nowrap;
+  text-shadow: 0 2px 10px rgb(0 0 0 / 20%);
+  pointer-events: none;
+}
+
+/* Arrow controls */
+.arrow {
+  position: absolute;
+  z-index: 10;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: clamp(34px, 5vw, 48px);
+  height: clamp(34px, 5vw, 48px);
+  border: 1px solid rgb(31 77 58 / 25%);
+  border-radius: 50%;
+  background: #F4F7F1;
+  color: #1F4D3A;
+  font-size: clamp(19px, 3vw, 25px);
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition: background 200ms ease, color 200ms ease, scale 200ms ease;
+}
+
+.arrow:hover {
+  background: #1F4D3A;
+  color: white;
+  scale: 1.08;
+}
+
+.previous {
+  left: 0;
+}
+
+.next {
+  right: 0;
+}
+
+.arrow:focus-visible,
+.galleryButton:focus-visible {
+  outline: 3px solid #6B9478;
+  outline-offset: 4px;
+}
+
+/* Footer */
+.galleryFooter {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 8%;
+  color: #1F4D3A;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .gallery {
+    max-width: 560px;
+  }
+
+  .galleryStage {
+    padding-inline: 35px;
+  }
+
+  .galleryButton {
+    height: clamp(340px, 75vw, 460px);
+  }
+
+  .slot0 {
+    top: 8%;
+    left: 22%;
+    width: 58%;
+    height: 84%;
+  }
+
+  .slot1,
+  .slot2 {
+    height: 65%;
+  }
+
+  .slot3,
+  .slot4 {
+    height: 62%;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 420px) {
+  .galleryStage {
+    padding-inline: 29px;
+  }
+
+  .galleryButton {
+    height: 340px;
+  }
+
+  .card {
+    border-width: 3px;
+  }
+
+  .slot0 {
+    left: 20%;
+    width: 62%;
+  }
+
+  .slot1,
+  .slot2 {
+    width: 48%;
+  }
+
+  .slot3,
+  .slot4 {
+    width: 47%;
+  }
+
+  .clickText {
+    font-size: 17px;
+  }
+
+  .galleryFooter {
+    font-size: 8px;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .photo,
+  .arrow {
+    transition: none;
+  }
+}
