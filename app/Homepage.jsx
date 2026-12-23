@@ -140,7 +140,7 @@ export default function Home() {
 
         {/* Top content */}
         <div>
-          <div className="flex items-center justify-center gap-2.5 text-[12px] font-semibold tracking-[.16em] text-pine/60">
+          <div className="sm:mt-20 flex items-center justify-center gap-2.5 text-[12px] font-semibold tracking-[.16em] text-pine/60">
             <span className="h-px w-[22px] bg-moss" />
             MEET YOUR DENTAL TEAM
           </div>
@@ -154,7 +154,7 @@ export default function Home() {
 
         {/* Bottom content */}
         <div className="mt-6 flex flex-col gap-4 sm:mt-8 md:mt-12 md:flex-row md:items-end md:justify-between md:gap-10">
-          <p className="mb-0 rounded-sm text-center  px-5 py-4 text-[clamp(18px,2.4vw,35px)] leading-[1.5] text-black sm:px-7 sm:py-5">
+          <p className="mb-0 rounded-sm text-center  px-5 py-4 text-[clamp(18px,2.4vw,35px)] leading-[1.5] text-black sm:px-7 sm:py-5 ">
             <span className="whitespace-nowrap font-extrabold text-forest">
               Dr. Atul Agrawal
             </span>
